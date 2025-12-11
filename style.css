@@ -1,0 +1,36 @@
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.iner ul li a{
+   text-decoration: none;
+   color: black;
+}
+.iner ul{
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.cont h1 a{
+    text-decoration: none;
+    color: black;
+}
+#void button{
+    background-color: #03438c;
+    border: 1px solid #03438c;
+    color: white;
+}
+#hell button{
+    background-color: #8cd867;
+    border: 1px solid #8cd867;
+    color: white;
+}
+#folo button{
+    background-color: #03438c;
+    border: 1px solid #03438c;
+    color: white;
+    border-radius: 20px;
+    padding: 8px;
+}
